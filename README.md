@@ -22,6 +22,9 @@ Si vous relancez l'exploration dans la même fenêtre, elle reprend à l'endroit
 
 - Flèches : élément voisin dans cette direction.
 - NVDA+Entrée : cliquer et quitter l'exploration. Si l'élément ne semble pas cliquable, NVDA le dit ; un double appui rapide clique quand même.
+- NVDA+Plus du pavé numérique (la touche au-dessus d'Entrée) : clic droit, puis sortie de l'exploration.
+- Contrôle+flèche bas : quitter la fenêtre pour explorer le reste de l'écran (barre des tâches, bureau, autres fenêtres visibles). NVDA annonce la fenêtre où vous arrivez.
+- Contrôle+flèche haut : revenir dans la fenêtre de départ, à l'endroit où vous l'aviez quittée.
 - Page suivante et Page précédente : élément suivant ou précédent, dans l'ordre de lecture.
 - Début et Fin : premier et dernier élément.
 - F5 : analyser à nouveau la fenêtre.
@@ -30,9 +33,17 @@ Si vous relancez l'exploration dans la même fenêtre, elle reprend à l'endroit
 
 Les deux touches Entrée conviennent, la principale et celle du pavé numérique.
 
+## Explorer autour de la fenêtre
+
+Explorer autour ne change pas la fenêtre active : si vous quittez avec Échap, vous êtes de retour dans la fenêtre de départ. Les fenêtres entièrement recouvertes ne sont pas proposées.
+
 ## Applications très peu accessibles
 
 Quand l'application fournit moins de cinq éléments nommés, la reconnaissance de texte de Windows se lance automatiquement. Les textes trouvés deviennent cliquables, ou servent de nom aux boutons sans étiquette.
+
+## Mises à jour
+
+Une fois par jour, l'extension demande à GitHub s'il existe une version plus récente et vous propose de l'installer. Rien n'est installé sans votre accord. Pour vérifier vous-même : menu NVDA, Outils, « Explorateur d'écran aux flèches : rechercher une mise à jour ».
 
 ## Limites
 
